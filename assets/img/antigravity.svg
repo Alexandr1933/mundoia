@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071126"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4285f4"/><stop offset=".5" stop-color="#9b72cb"/><stop offset="1" stop-color="#d96570"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1080" cy="40" r="220" fill="#4285f4" opacity="0.25"/><circle cx="80" cy="650" r="200" fill="#9b72cb" opacity="0.18"/>
+<rect x="70" y="90" width="520" height="495" rx="36" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+<circle cx="120" cy="140" r="10" fill="#f87171"/><circle cx="155" cy="140" r="10" fill="#facc15"/><circle cx="190" cy="140" r="10" fill="#4ade80"/>
+<text x="110" y="215" font-family="Arial,sans-serif" font-size="42" font-weight="bold" fill="#ffffff">Google Antigravity</text>
+<text x="110" y="262" font-family="Arial,sans-serif" font-size="30" fill="#93c5fd">Remote Agents</text>
+<rect x="110" y="300" width="440" height="64" rx="16" fill="#1e293b"/>
+<text x="135" y="342" font-family="Arial,sans-serif" font-size="25" fill="#e2e8f0">▶  Agente trabalhando na nuvem…</text>
+<rect x="110" y="390" width="440" height="64" rx="16" fill="#1e293b"/>
+<text x="135" y="432" font-family="Arial,sans-serif" font-size="25" fill="#e2e8f0">✓  Código escrito e testado</text>
+<rect x="110" y="480" width="260" height="58" rx="29" fill="url(#a)"/>
+<text x="145" y="518" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#ffffff">PLANO GRÁTIS</text>
+<text x="650" y="230" font-family="Arial,sans-serif" font-size="64" font-weight="bold" fill="#ffffff">PC desligado.</text>
+<text x="650" y="315" font-family="Arial,sans-serif" font-size="64" font-weight="bold" fill="#93c5fd">IA programando.</text>
+<text x="650" y="405" font-family="Arial,sans-serif" font-size="34" fill="#e2e8f0">Direto do celular, no Brasil</text>
+<text x="650" y="490" font-family="Arial,sans-serif" font-size="28" fill="#cbd5e1">antigravity.google.com</text>
+</svg>
