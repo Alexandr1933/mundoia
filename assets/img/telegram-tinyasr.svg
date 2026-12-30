@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0c2d48"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#229ed9"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1100" cy="30" r="230" fill="#229ed9" opacity="0.25"/><circle cx="60" cy="660" r="200" fill="#38bdf8" opacity="0.16"/>
+<rect x="55" y="60" width="640" height="555" rx="36" fill="#0f1c2e" stroke="#1e3a5f" stroke-width="3"/>
+<circle cx="150" cy="150" r="52" fill="url(#a)"/>
+<path d="M118 152 L186 124 L168 188 L150 164 L134 178 L138 154 Z" fill="#ffffff"/>
+<text x="225" y="145" font-family="Arial,sans-serif" font-size="48" font-weight="bold" fill="#ffffff">TinyASR</text>
+<text x="228" y="188" font-family="Arial,sans-serif" font-size="26" fill="#7dd3fc">Telegram • transcrição sem internet</text>
+<g fill="#38bdf8"><rect x="100" y="270" width="14" height="44" rx="7"/><rect x="130" y="250" width="14" height="84" rx="7"/><rect x="160" y="232" width="14" height="120" rx="7"/><rect x="190" y="258" width="14" height="68" rx="7"/><rect x="220" y="240" width="14" height="104" rx="7"/><rect x="250" y="266" width="14" height="52" rx="7"/><rect x="280" y="248" width="14" height="88" rx="7"/><rect x="310" y="276" width="14" height="32" rx="7"/></g>
+<text x="370" y="282" font-family="Arial,sans-serif" font-size="30" fill="#e0f2fe">🎙️ áudio → texto</text>
+<text x="370" y="326" font-family="Arial,sans-serif" font-size="24" fill="#bae6fd">no próprio aparelho</text>
+<rect x="95" y="400" width="560" height="66" rx="16" fill="#082f49"/>
+<text x="120" y="442" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#bae6fd">✓ 75 línguas, com português</text>
+<rect x="95" y="486" width="560" height="66" rx="16" fill="#052e2b"/>
+<text x="120" y="528" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#99f6e4">✓ Grátis e código aberto</text>
+<rect x="740" y="110" width="390" height="455" rx="42" fill="#0a1626" stroke="#334155" stroke-width="3"/>
+<rect x="775" y="160" width="320" height="92" rx="20" fill="#1e3a5f"/>
+<text x="800" y="200" font-family="Arial,sans-serif" font-size="23" fill="#ffffff">▶ Áudio de 2:14</text>
+<text x="800" y="232" font-family="Arial,sans-serif" font-size="20" fill="#93c5fd">sem internet 📴</text>
+<rect x="775" y="280" width="320" height="190" rx="20" fill="#f8fafc"/>
+<text x="800" y="322" font-family="Arial,sans-serif" font-size="22" fill="#0f172a">“Oi, chego aí às</text>
+<text x="800" y="356" font-family="Arial,sans-serif" font-size="22" fill="#0f172a">sete, leva o</text>
+<text x="800" y="390" font-family="Arial,sans-serif" font-size="22" fill="#0f172a">documento, por</text>
+<text x="800" y="424" font-family="Arial,sans-serif" font-size="22" fill="#0f172a">favor.”</text>
+<text x="775" y="520" font-family="Arial,sans-serif" font-size="21" fill="#7dd3fc">o som não sai do celular 🔒</text>
+</svg>
