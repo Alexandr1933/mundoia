@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1100" cy="30" r="230" fill="#7c3aed" opacity="0.28"/><circle cx="60" cy="660" r="200" fill="#ec4899" opacity="0.16"/>
+<rect x="55" y="55" width="1090" height="565" rx="36" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+<rect x="55" y="55" width="1090" height="86" rx="36" fill="#111827"/>
+<circle cx="120" cy="98" r="16" fill="#f87171"/><circle cx="165" cy="98" r="16" fill="#facc15"/><circle cx="210" cy="98" r="16" fill="#4ade80"/>
+<text x="260" y="112" font-family="Arial,sans-serif" font-size="38" font-weight="bold" fill="#ffffff">Unsloth Creative Studio</text>
+<text x="880" y="112" font-family="Arial,sans-serif" font-size="24" fill="#c4b5fd">grátis • no seu PC</text>
+<g font-family="Arial,sans-serif" font-size="27" font-weight="bold">
+<rect x="95" y="175" width="235" height="250" rx="24" fill="#312e81"/><text x="125" y="245" fill="#ffffff">🖼️ Imagem</text><text x="125" y="300" font-size="22" fill="#c7d2fe">criar e editar</text><text x="125" y="340" font-size="22" fill="#c7d2fe">tirar o fundo</text>
+<rect x="360" y="175" width="235" height="250" rx="24" fill="#500724"/><text x="390" y="245" fill="#ffffff">🎬 Vídeo</text><text x="390" y="300" font-size="22" fill="#fbcfe8">foto que se mexe</text><text x="390" y="340" font-size="22" fill="#fbcfe8">com som</text>
+<rect x="625" y="175" width="235" height="250" rx="24" fill="#082f49"/><text x="655" y="245" fill="#ffffff">🎙️ Voz</text><text x="655" y="300" font-size="22" fill="#bae6fd">texto vira fala</text><text x="655" y="340" font-size="22" fill="#bae6fd">até sem placa</text>
+<rect x="890" y="175" width="215" height="250" rx="24" fill="#052e2b"/><text x="915" y="245" fill="#ffffff">🎵 Música</text><text x="915" y="300" font-size="22" fill="#99f6e4">letra vira canção</text><text x="915" y="340" font-size="22" fill="#99f6e4">separar faixas</text>
+</g>
+<rect x="95" y="470" width="1010" height="105" rx="22" fill="url(#a)"/>
+<text x="130" y="518" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#ffffff">Tudo num programa só, rodando no seu computador</text>
+<text x="130" y="555" font-family="Arial,sans-serif" font-size="23" fill="#ede9fe">Sem assinatura • código aberto • seus arquivos não saem da máquina</text>
+</svg>
